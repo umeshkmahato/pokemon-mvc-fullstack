@@ -1,0 +1,14 @@
+.pokemon-card {
+  background: #f6f6f6;
+  border-radius: 10px;
+  padding: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.pokemon-card:hover {
+  transform: scale(1.05);
+}
+.pokemon-card img {
+  width: 100px;
+  height: 100px;
+}

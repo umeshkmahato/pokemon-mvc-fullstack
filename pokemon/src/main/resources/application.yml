@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: pokemon
+  cache:
+    type: simple
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+server:
+  port: 8080
+springdoc:
+  swagger-ui:
+    path: /swagger-ui
+    operationsSorter: alpha
+  api-docs:
+    path: /v3/api-docs
+pokeapi:
+  base-url: https://pokeapi.co/api/v2
+  prefetch:
+    limit: 20
